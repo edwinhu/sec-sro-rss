@@ -2,29 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/edwinhu/sec-sro-rss</id>
   <title>SEC Self-Regulatory Organization Rulemaking</title>
-  <updated>2026-11-28T00:51:37.619705+00:00</updated>
+  <updated>2026-11-28T14:46:17.783298+00:00</updated>
   <link href="https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking" rel="alternate"/>
   <link href="https://edwinhu.github.io/sec-sro-rss/feed.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Filtered SEC SRO filings (excludes immediate effectiveness notices and crypto)</subtitle>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/11/13/2026-23180/self-regulatory-organizations-nasdaq-ise-llc-notice-of-filing-of-amendment-no-2-and-order-granting</id>
-    <title>Self-Regulatory Organizations; Nasdaq ISE, LLC; Notice of Filing of Amendment No. 2 and Order Granting Accelerated Approval of a Proposed Rule Change, as Modified by Amendment No. 2, To Amend the Criteria for Underlying Securities</title>
-    <updated>2026-11-13T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-11-13</content>
-    <link href="https://www.federalregister.gov/documents/2026/11/13/2026-23180/self-regulatory-organizations-nasdaq-ise-llc-notice-of-filing-of-amendment-no-2-and-order-granting"/>
-    <published>2026-11-13T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/11/13/2026-23185/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of-a</id>
-    <title>Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing of a Proposed Rule Change To Amend the FINRA By-Laws, the FINRA Regulation By-Laws, the Plan of Allocation and Delegation of Functions by FINRA to Subsidiaries, FINRA's Restated Certificate of Incorporation, and FINRA Rule 5110</title>
-    <updated>2026-11-13T00:00:00+00:00</updated>
-    <content>Source: Finra
-Date: 2026-11-13</content>
-    <link href="https://www.federalregister.gov/documents/2026/11/13/2026-23185/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of-a"/>
-    <published>2026-11-13T00:00:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.federalregister.gov/documents/2026/11/17/2026-23325/agency-information-collection-activities-submission-for-omb-review-comment-request-revision</id>
     <title>Agency Information Collection Activities; Submission for OMB Review; Comment Request; Revision: Ombudsman Matter Management System (OMMS) Form</title>
@@ -168,5 +150,14 @@ Date: 2026-11-27</content>
 Date: 2026-11-27</content>
     <link href="https://www.federalregister.gov/documents/2026/11/27/2026-24067/self-regulatory-organizations-ice-clear-credit-llc-notice-of-filing-of-proposed-rule-change-relating"/>
     <published>2026-11-27T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/11/30/2026-24299/self-regulatory-organizations-fixed-income-clearing-corporation-order-approving-a-proposed-rule</id>
+    <title>Self-Regulatory Organizations; Fixed Income Clearing Corporation; Order Approving a Proposed Rule Change, as Modified by Partial Amendment No. 1, To Modify the GSD Rules To Adopt a U.S. Treasury Clearing Trade Submission Requirement</title>
+    <updated>2026-11-30T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-11-30</content>
+    <link href="https://www.federalregister.gov/documents/2026/11/30/2026-24299/self-regulatory-organizations-fixed-income-clearing-corporation-order-approving-a-proposed-rule"/>
+    <published>2026-11-30T00:00:00+00:00</published>
   </entry>
 </feed>

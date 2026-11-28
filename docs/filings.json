@@ -1,7 +1,15 @@
 {
-  "updated": "2026-11-28T00:51:37.650691+00:00",
-  "count": 18,
+  "updated": "2026-11-28T14:46:17.800361+00:00",
+  "count": 17,
   "filings": [
+    {
+      "id": "725d51670c3b",
+      "title": "Self-Regulatory Organizations; Fixed Income Clearing Corporation; Order Approving a Proposed Rule Change, as Modified by Partial Amendment No. 1, To Modify the GSD Rules To Adopt a U.S. Treasury Clearing Trade Submission Requirement",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24299/self-regulatory-organizations-fixed-income-clearing-corporation-order-approving-a-proposed-rule",
+      "date": "2026-11-30",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "b447c8417473",
       "title": "Self-Regulatory Organizations; ICE Clear Credit LLC; Notice of Filing of Proposed Rule Change Relating to ICC's Exercise Procedures",
@@ -127,22 +135,6 @@
       "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Revision: Ombudsman Matter Management System (OMMS) Form",
       "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23325/agency-information-collection-activities-submission-for-omb-review-comment-request-revision",
       "date": "2026-11-17",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "88f091e8db65",
-      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing of a Proposed Rule Change To Amend the FINRA By-Laws, the FINRA Regulation By-Laws, the Plan of Allocation and Delegation of Functions by FINRA to Subsidiaries, FINRA's Restated Certificate of Incorporation, and FINRA Rule 5110",
-      "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23185/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of-a",
-      "date": "2026-11-13",
-      "description": "",
-      "source": "finra"
-    },
-    {
-      "id": "7fd8e8bde8bc",
-      "title": "Self-Regulatory Organizations; Nasdaq ISE, LLC; Notice of Filing of Amendment No. 2 and Order Granting Accelerated Approval of a Proposed Rule Change, as Modified by Amendment No. 2, To Amend the Criteria for Underlying Securities",
-      "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23180/self-regulatory-organizations-nasdaq-ise-llc-notice-of-filing-of-amendment-no-2-and-order-granting",
-      "date": "2026-11-13",
       "description": "",
       "source": "national-securities-exchanges"
     }
