@@ -1,7 +1,15 @@
 {
-  "updated": "2026-11-30T17:51:12.934178+00:00",
-  "count": 17,
+  "updated": "2026-12-01T08:09:44.178479+00:00",
+  "count": 18,
   "filings": [
+    {
+      "id": "01beb9d57d35",
+      "title": "Self-Regulatory Organizations; Cboe Futures Exchange, LLC; Notice of a Filing of a Proposed Rule Change Regarding Application of CFE Rules To Reference Interests",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24371/self-regulatory-organizations-cboe-futures-exchange-llc-notice-of-a-filing-of-a-proposed-rule-change",
+      "date": "2026-12-01",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "725d51670c3b",
       "title": "Self-Regulatory Organizations; Fixed Income Clearing Corporation; Order Approving a Proposed Rule Change, as Modified by Partial Amendment No. 1, To Modify the GSD Rules To Adopt a U.S. Treasury Clearing Trade Submission Requirement",
