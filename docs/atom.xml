@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/edwinhu/sec-sro-rss</id>
   <title>SEC Self-Regulatory Organization Rulemaking</title>
-  <updated>2026-12-01T08:09:44.156674+00:00</updated>
+  <updated>2026-12-02T09:47:59.581972+00:00</updated>
   <link href="https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking" rel="alternate"/>
   <link href="https://edwinhu.github.io/sec-sro-rss/feed.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -168,5 +168,14 @@ Date: 2026-11-30</content>
 Date: 2026-12-01</content>
     <link href="https://www.federalregister.gov/documents/2026/12/01/2026-24371/self-regulatory-organizations-cboe-futures-exchange-llc-notice-of-a-filing-of-a-proposed-rule-change"/>
     <published>2026-12-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/02/2026-24374/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-of-proposed-rule-change-to</id>
+    <title>Self-Regulatory Organizations; CME Securities Clearing Inc.; Order Approving of Proposed Rule Change To Adopt Standards for Establishing Cross-Margin Arrangements and Adopt a Cross-Margin Arrangement with Chicago Mercantile Exchange Inc.</title>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-02</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/02/2026-24374/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-of-proposed-rule-change-to"/>
+    <published>2026-12-02T00:00:00+00:00</published>
   </entry>
 </feed>

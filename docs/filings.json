@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-01T08:09:44.178479+00:00",
-  "count": 18,
+  "updated": "2026-12-02T09:47:59.598206+00:00",
+  "count": 19,
   "filings": [
+    {
+      "id": "b52e3bf47dc5",
+      "title": "Self-Regulatory Organizations; CME Securities Clearing Inc.; Order Approving of Proposed Rule Change To Adopt Standards for Establishing Cross-Margin Arrangements and Adopt a Cross-Margin Arrangement with Chicago Mercantile Exchange Inc.",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24374/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-of-proposed-rule-change-to",
+      "date": "2026-12-02",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "01beb9d57d35",
       "title": "Self-Regulatory Organizations; Cboe Futures Exchange, LLC; Notice of a Filing of a Proposed Rule Change Regarding Application of CFE Rules To Reference Interests",
