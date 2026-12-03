@@ -2,20 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/edwinhu/sec-sro-rss</id>
   <title>SEC Self-Regulatory Organization Rulemaking</title>
-  <updated>2026-12-02T09:47:59.581972+00:00</updated>
+  <updated>2026-12-03T14:09:49.731482+00:00</updated>
   <link href="https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking" rel="alternate"/>
   <link href="https://edwinhu.github.io/sec-sro-rss/feed.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Filtered SEC SRO filings (excludes immediate effectiveness notices and crypto)</subtitle>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/11/17/2026-23325/agency-information-collection-activities-submission-for-omb-review-comment-request-revision</id>
-    <title>Agency Information Collection Activities; Submission for OMB Review; Comment Request; Revision: Ombudsman Matter Management System (OMMS) Form</title>
-    <updated>2026-11-17T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-11-17</content>
-    <link href="https://www.federalregister.gov/documents/2026/11/17/2026-23325/agency-information-collection-activities-submission-for-omb-review-comment-request-revision"/>
-    <published>2026-11-17T00:00:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.federalregister.gov/documents/2026/11/17/2026-23334/self-regulatory-organizations-nyse-american-llc-notice-of-filing-of-proposed-change-amending-section</id>
     <title>Self-Regulatory Organizations; NYSE American LLC; Notice of Filing of Proposed Change Amending Section 341 of the NYSE American Company Guide To Address Multi-Step Transactions</title>
@@ -177,5 +168,14 @@ Date: 2026-12-01</content>
 Date: 2026-12-02</content>
     <link href="https://www.federalregister.gov/documents/2026/12/02/2026-24374/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-of-proposed-rule-change-to"/>
     <published>2026-12-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/03/2026-24464/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-proposed-rule-change-to</id>
+    <title>Self-Regulatory Organizations; CME Securities Clearing Inc.; Order Approving Proposed Rule Change To Amend the CMESC Risk Management Framework Related to CMESC's Default Management Practices</title>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-03</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/03/2026-24464/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-proposed-rule-change-to"/>
+    <published>2026-12-03T00:00:00+00:00</published>
   </entry>
 </feed>

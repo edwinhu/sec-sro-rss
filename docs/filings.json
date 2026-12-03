@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-02T09:47:59.598206+00:00",
+  "updated": "2026-12-03T14:09:49.738187+00:00",
   "count": 19,
   "filings": [
+    {
+      "id": "c7d209ebefc3",
+      "title": "Self-Regulatory Organizations; CME Securities Clearing Inc.; Order Approving Proposed Rule Change To Amend the CMESC Risk Management Framework Related to CMESC's Default Management Practices",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24464/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-proposed-rule-change-to",
+      "date": "2026-12-03",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "b52e3bf47dc5",
       "title": "Self-Regulatory Organizations; CME Securities Clearing Inc.; Order Approving of Proposed Rule Change To Adopt Standards for Establishing Cross-Margin Arrangements and Adopt a Cross-Margin Arrangement with Chicago Mercantile Exchange Inc.",
@@ -142,14 +150,6 @@
       "id": "8abb018cd17e",
       "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing of Proposed Change Amending Section 341 of the NYSE American Company Guide To Address Multi-Step Transactions",
       "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23334/self-regulatory-organizations-nyse-american-llc-notice-of-filing-of-proposed-change-amending-section",
-      "date": "2026-11-17",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "9bee8645851c",
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Revision: Ombudsman Matter Management System (OMMS) Form",
-      "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23325/agency-information-collection-activities-submission-for-omb-review-comment-request-revision",
       "date": "2026-11-17",
       "description": "",
       "source": "national-securities-exchanges"
