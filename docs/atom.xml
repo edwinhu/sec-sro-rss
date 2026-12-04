@@ -2,29 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/edwinhu/sec-sro-rss</id>
   <title>SEC Self-Regulatory Organization Rulemaking</title>
-  <updated>2026-12-03T14:09:49.731482+00:00</updated>
+  <updated>2026-12-04T09:24:16.484109+00:00</updated>
   <link href="https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking" rel="alternate"/>
   <link href="https://edwinhu.github.io/sec-sro-rss/feed.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Filtered SEC SRO filings (excludes immediate effectiveness notices and crypto)</subtitle>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/11/17/2026-23334/self-regulatory-organizations-nyse-american-llc-notice-of-filing-of-proposed-change-amending-section</id>
-    <title>Self-Regulatory Organizations; NYSE American LLC; Notice of Filing of Proposed Change Amending Section 341 of the NYSE American Company Guide To Address Multi-Step Transactions</title>
-    <updated>2026-11-17T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-11-17</content>
-    <link href="https://www.federalregister.gov/documents/2026/11/17/2026-23334/self-regulatory-organizations-nyse-american-llc-notice-of-filing-of-proposed-change-amending-section"/>
-    <published>2026-11-17T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/11/17/2026-23337/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no</id>
-    <title>Self-Regulatory Organizations; The Depository Trust Company; Notice of Filing of Partial Amendment No. 1 and Notice of Designation of Longer Period for Commission Action on Proposed Rule Change To Establish and Implement AnnounceDirect for the Submission of Corporate Action Announcements</title>
-    <updated>2026-11-17T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-11-17</content>
-    <link href="https://www.federalregister.gov/documents/2026/11/17/2026-23337/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no"/>
-    <published>2026-11-17T00:00:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.federalregister.gov/documents/2026/11/18/2026-23423/self-regulatory-organizations-new-york-stock-exchange-llc-order-instituting-proceedings-to-determine</id>
     <title>Self-Regulatory Organizations; New York Stock Exchange LLC; Order Instituting Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Sections 303A.00 and 303A.07 of the NYSE Listed Company Manual</title>
@@ -177,5 +159,14 @@ Date: 2026-12-02</content>
 Date: 2026-12-03</content>
     <link href="https://www.federalregister.gov/documents/2026/12/03/2026-24464/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-proposed-rule-change-to"/>
     <published>2026-12-03T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/04/2026-24584/self-regulatory-organizations-the-options-clearing-corporation-order-approving-proposed-rule-change</id>
+    <title>Self-Regulatory Organizations; The Options Clearing Corporation; Order Approving Proposed Rule Change by The Options Clearing Corporation Concerning Revisions to OCC Rule 213-Cybersecurity Obligations</title>
+    <updated>2026-12-04T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-04</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/04/2026-24584/self-regulatory-organizations-the-options-clearing-corporation-order-approving-proposed-rule-change"/>
+    <published>2026-12-04T00:00:00+00:00</published>
   </entry>
 </feed>
