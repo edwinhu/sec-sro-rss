@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-09T03:03:44.969661+00:00",
-  "count": 14,
+  "updated": "2026-12-09T19:43:24.660562+00:00",
+  "count": 15,
   "filings": [
+    {
+      "id": "36a09502068d",
+      "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing and Order Granting Accelerated Approval of a Proposed Rule Change To Adopt Rules Related to the Listing and Trading of Closed-End Funds on the Exchange",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24910/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-order-granting",
+      "date": "2026-12-09",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
+    {
+      "id": "20835f3eb164",
+      "title": "Self-Regulatory Organizations; New York Stock Exchange LLC; Order Granting Approval of a Proposed Rule Change To Amend Rule 7.10 (Clearly Erroneous Executions)",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24909/self-regulatory-organizations-new-york-stock-exchange-llc-order-granting-approval-of-a-proposed-rule",
+      "date": "2026-12-09",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
+    {
+      "id": "3d9a7ed051ba",
+      "title": "Self-Regulatory Organizations; Long-Term Stock Exchange, Inc.; Corrected Notice of Filing of Proposed Rule Change To Amend Article III, Section 3.6 of the LTSE Bylaws Regarding Vacancies on the Board of Directors",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24902/self-regulatory-organizations-long-term-stock-exchange-inc-corrected-notice-of-filing-of-proposed",
+      "date": "2026-12-09",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "21a59278e61e",
       "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Designation of Longer Period for Commission Action on Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Exchange Rule 13.003 Related to Proxy Voting",
@@ -95,22 +119,6 @@
       "title": "Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing of Amendment No. 2 and Order Granting Accelerated Approval of a Proposed Rule Change, as Modified by Amendment No. 2, To Allow Stop-Limit Complex Orders and Establish Stop Complex Order Auctions as a New Type of Auction Mechanism",
       "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23850/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-of-amendment-no-2-and-order",
       "date": "2026-11-24",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "8bf0ad67acd5",
-      "title": "Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing of a Proposed Rule Change To Adopt Rules To Govern the Trading of Options on the Exchange",
-      "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23748/self-regulatory-organizations-24x-national-exchange-llc-notice-of-filing-of-a-proposed-rule-change",
-      "date": "2026-11-23",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "24d22bf77a7e",
-      "title": "Self-Regulatory Organizations; The Depository Trust Company; Notice of Filing of Partial Amendment No. 1 and Order Granting Accelerated Approval of a Proposed Rule Change, as Modified by Partial Amendment No. 1, To Modernize the Direct Registration System",
-      "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23743/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no",
-      "date": "2026-11-23",
       "description": "",
       "source": "national-securities-exchanges"
     }

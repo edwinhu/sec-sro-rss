@@ -2,29 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/edwinhu/sec-sro-rss</id>
   <title>SEC Self-Regulatory Organization Rulemaking</title>
-  <updated>2026-12-09T03:03:44.948791+00:00</updated>
+  <updated>2026-12-09T19:43:24.622988+00:00</updated>
   <link href="https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking" rel="alternate"/>
   <link href="https://edwinhu.github.io/sec-sro-rss/feed.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Filtered SEC SRO filings (excludes immediate effectiveness notices and crypto)</subtitle>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/11/23/2026-23743/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no</id>
-    <title>Self-Regulatory Organizations; The Depository Trust Company; Notice of Filing of Partial Amendment No. 1 and Order Granting Accelerated Approval of a Proposed Rule Change, as Modified by Partial Amendment No. 1, To Modernize the Direct Registration System</title>
-    <updated>2026-11-23T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-11-23</content>
-    <link href="https://www.federalregister.gov/documents/2026/11/23/2026-23743/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-of-partial-amendment-no"/>
-    <published>2026-11-23T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/11/23/2026-23748/self-regulatory-organizations-24x-national-exchange-llc-notice-of-filing-of-a-proposed-rule-change</id>
-    <title>Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing of a Proposed Rule Change To Adopt Rules To Govern the Trading of Options on the Exchange</title>
-    <updated>2026-11-23T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-11-23</content>
-    <link href="https://www.federalregister.gov/documents/2026/11/23/2026-23748/self-regulatory-organizations-24x-national-exchange-llc-notice-of-filing-of-a-proposed-rule-change"/>
-    <published>2026-11-23T00:00:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.federalregister.gov/documents/2026/11/24/2026-23850/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-of-amendment-no-2-and-order</id>
     <title>Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing of Amendment No. 2 and Order Granting Accelerated Approval of a Proposed Rule Change, as Modified by Amendment No. 2, To Allow Stop-Limit Complex Orders and Establish Stop Complex Order Auctions as a New Type of Auction Mechanism</title>
@@ -132,5 +114,32 @@ Date: 2026-12-07</content>
 Date: 2026-12-07</content>
     <link href="https://www.federalregister.gov/documents/2026/12/07/2026-24708/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-designation-of-longer-period-for"/>
     <published>2026-12-07T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/09/2026-24902/self-regulatory-organizations-long-term-stock-exchange-inc-corrected-notice-of-filing-of-proposed</id>
+    <title>Self-Regulatory Organizations; Long-Term Stock Exchange, Inc.; Corrected Notice of Filing of Proposed Rule Change To Amend Article III, Section 3.6 of the LTSE Bylaws Regarding Vacancies on the Board of Directors</title>
+    <updated>2026-12-09T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-09</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/09/2026-24902/self-regulatory-organizations-long-term-stock-exchange-inc-corrected-notice-of-filing-of-proposed"/>
+    <published>2026-12-09T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/09/2026-24909/self-regulatory-organizations-new-york-stock-exchange-llc-order-granting-approval-of-a-proposed-rule</id>
+    <title>Self-Regulatory Organizations; New York Stock Exchange LLC; Order Granting Approval of a Proposed Rule Change To Amend Rule 7.10 (Clearly Erroneous Executions)</title>
+    <updated>2026-12-09T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-09</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/09/2026-24909/self-regulatory-organizations-new-york-stock-exchange-llc-order-granting-approval-of-a-proposed-rule"/>
+    <published>2026-12-09T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/09/2026-24910/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-order-granting</id>
+    <title>Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing and Order Granting Accelerated Approval of a Proposed Rule Change To Adopt Rules Related to the Listing and Trading of Closed-End Funds on the Exchange</title>
+    <updated>2026-12-09T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-09</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/09/2026-24910/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-order-granting"/>
+    <published>2026-12-09T00:00:00+00:00</published>
   </entry>
 </feed>
