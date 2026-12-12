@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-12T04:49:15.540653+00:00",
+  "updated": "2026-12-12T21:18:06.179845+00:00",
   "count": 15,
   "filings": [
+    {
+      "id": "fad175a423de",
+      "title": "Self-Regulatory Organizations; CME Securities Clearing Inc.; Notice of Filing of and Immediate Effectiveness of Proposed Rule Change To Adopt a Fee Schedule",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25303/self-regulatory-organizations-cme-securities-clearing-inc-notice-of-filing-of-and-immediate",
+      "date": "2026-12-14",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
+    {
+      "id": "9641908e2a42",
+      "title": "Self-Regulatory Organizations; National Securities Clearing Corporation; Notice of Filing of Proposed Rule Change Concerning Risk Management Enhancements To Support Extended Trading Hours for the U.S. Equity Markets",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25301/self-regulatory-organizations-national-securities-clearing-corporation-notice-of-filing-of-proposed",
+      "date": "2026-12-14",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "4eff251ec3cc",
       "title": "Self-Regulatory Organizations; NYSE American LLC; Stay Order",
@@ -105,22 +121,6 @@
       "date": "2026-11-27",
       "description": "",
       "source": "national-securities-exchanges"
-    },
-    {
-      "id": "e8e6b082f9f2",
-      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Order Approving a Proposed Rule Change To Amend FINRA Rule 4522 (Periodic Security Counts, Verifications and Comparisons) To Modify Position Statement and Reconciliation Requirements for Members Holding Certain Alternative Investments",
-      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24061/self-regulatory-organizations-financial-industry-regulatory-authority-inc-order-approving-a-proposed",
-      "date": "2026-11-27",
-      "description": "",
-      "source": "finra"
-    },
-    {
-      "id": "5850968fbd55",
-      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing of Partial Amendment No. 1 and Order Instituting Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change, as Modified by Partial Amendment No. 1, To Amend the Codes of Arbitration Procedure To Make Changes to Certain Provisions Relating to Arbitrator List Selection",
-      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24057/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of",
-      "date": "2026-11-27",
-      "description": "",
-      "source": "finra"
     }
   ]
 }
