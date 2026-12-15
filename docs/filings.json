@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-14T23:57:06.805773+00:00",
-  "count": 15,
+  "updated": "2026-12-15T18:09:01.322709+00:00",
+  "count": 16,
   "filings": [
+    {
+      "id": "dffab3095fee",
+      "title": "Self-Regulatory Organizations; Nasdaq ISE, LLC; Notice of Filing of Proposed Rule Change To Amend Options Listing Requirements",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25422/self-regulatory-organizations-nasdaq-ise-llc-notice-of-filing-of-proposed-rule-change-to-amend",
+      "date": "2026-12-15",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
+    {
+      "id": "ac6ee8d5ba6b",
+      "title": "Self-Regulatory Organizations; ICE Clear Credit LLC; Order Approving Proposed Rule Change Relating to the Procedures for Monitoring Compliance With the Eligible Secondary Market Transaction Submission Requirements",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25416/self-regulatory-organizations-ice-clear-credit-llc-order-approving-proposed-rule-change-relating-to",
+      "date": "2026-12-15",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
+    {
+      "id": "615f124c0a99",
+      "title": "Self-Regulatory Organizations; ICE Clear Credit LLC; Notice of Filing of Proposed Rule Change Relating to the Governance Playbook",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25409/self-regulatory-organizations-ice-clear-credit-llc-notice-of-filing-of-proposed-rule-change-relating",
+      "date": "2026-12-15",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "fad175a423de",
       "title": "Self-Regulatory Organizations; CME Securities Clearing Inc.; Notice of Filing of and Immediate Effectiveness of Proposed Rule Change To Adopt a Fee Schedule",
@@ -103,22 +127,6 @@
       "title": "Self-Regulatory Organizations; Cboe Futures Exchange, LLC; Notice of a Filing of a Proposed Rule Change Regarding Application of CFE Rules To Reference Interests",
       "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24371/self-regulatory-organizations-cboe-futures-exchange-llc-notice-of-a-filing-of-a-proposed-rule-change",
       "date": "2026-12-01",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "725d51670c3b",
-      "title": "Self-Regulatory Organizations; Fixed Income Clearing Corporation; Order Approving a Proposed Rule Change, as Modified by Partial Amendment No. 1, To Modify the GSD Rules To Adopt a U.S. Treasury Clearing Trade Submission Requirement",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24299/self-regulatory-organizations-fixed-income-clearing-corporation-order-approving-a-proposed-rule",
-      "date": "2026-11-30",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "b447c8417473",
-      "title": "Self-Regulatory Organizations; ICE Clear Credit LLC; Notice of Filing of Proposed Rule Change Relating to ICC's Exercise Procedures",
-      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24067/self-regulatory-organizations-ice-clear-credit-llc-notice-of-filing-of-proposed-rule-change-relating",
-      "date": "2026-11-27",
       "description": "",
       "source": "national-securities-exchanges"
     }

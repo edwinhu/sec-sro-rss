@@ -2,29 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/edwinhu/sec-sro-rss</id>
   <title>SEC Self-Regulatory Organization Rulemaking</title>
-  <updated>2026-12-14T23:57:06.799068+00:00</updated>
+  <updated>2026-12-15T18:09:01.246070+00:00</updated>
   <link href="https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking" rel="alternate"/>
   <link href="https://edwinhu.github.io/sec-sro-rss/feed.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Filtered SEC SRO filings (excludes immediate effectiveness notices and crypto)</subtitle>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/11/27/2026-24067/self-regulatory-organizations-ice-clear-credit-llc-notice-of-filing-of-proposed-rule-change-relating</id>
-    <title>Self-Regulatory Organizations; ICE Clear Credit LLC; Notice of Filing of Proposed Rule Change Relating to ICC's Exercise Procedures</title>
-    <updated>2026-11-27T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-11-27</content>
-    <link href="https://www.federalregister.gov/documents/2026/11/27/2026-24067/self-regulatory-organizations-ice-clear-credit-llc-notice-of-filing-of-proposed-rule-change-relating"/>
-    <published>2026-11-27T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/11/30/2026-24299/self-regulatory-organizations-fixed-income-clearing-corporation-order-approving-a-proposed-rule</id>
-    <title>Self-Regulatory Organizations; Fixed Income Clearing Corporation; Order Approving a Proposed Rule Change, as Modified by Partial Amendment No. 1, To Modify the GSD Rules To Adopt a U.S. Treasury Clearing Trade Submission Requirement</title>
-    <updated>2026-11-30T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-11-30</content>
-    <link href="https://www.federalregister.gov/documents/2026/11/30/2026-24299/self-regulatory-organizations-fixed-income-clearing-corporation-order-approving-a-proposed-rule"/>
-    <published>2026-11-30T00:00:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.federalregister.gov/documents/2026/12/01/2026-24371/self-regulatory-organizations-cboe-futures-exchange-llc-notice-of-a-filing-of-a-proposed-rule-change</id>
     <title>Self-Regulatory Organizations; Cboe Futures Exchange, LLC; Notice of a Filing of a Proposed Rule Change Regarding Application of CFE Rules To Reference Interests</title>
@@ -141,5 +123,32 @@ Date: 2026-12-14</content>
 Date: 2026-12-14</content>
     <link href="https://www.federalregister.gov/documents/2026/12/14/2026-25303/self-regulatory-organizations-cme-securities-clearing-inc-notice-of-filing-of-and-immediate"/>
     <published>2026-12-14T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/15/2026-25409/self-regulatory-organizations-ice-clear-credit-llc-notice-of-filing-of-proposed-rule-change-relating</id>
+    <title>Self-Regulatory Organizations; ICE Clear Credit LLC; Notice of Filing of Proposed Rule Change Relating to the Governance Playbook</title>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-15</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/15/2026-25409/self-regulatory-organizations-ice-clear-credit-llc-notice-of-filing-of-proposed-rule-change-relating"/>
+    <published>2026-12-15T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/15/2026-25416/self-regulatory-organizations-ice-clear-credit-llc-order-approving-proposed-rule-change-relating-to</id>
+    <title>Self-Regulatory Organizations; ICE Clear Credit LLC; Order Approving Proposed Rule Change Relating to the Procedures for Monitoring Compliance With the Eligible Secondary Market Transaction Submission Requirements</title>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-15</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/15/2026-25416/self-regulatory-organizations-ice-clear-credit-llc-order-approving-proposed-rule-change-relating-to"/>
+    <published>2026-12-15T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/15/2026-25422/self-regulatory-organizations-nasdaq-ise-llc-notice-of-filing-of-proposed-rule-change-to-amend</id>
+    <title>Self-Regulatory Organizations; Nasdaq ISE, LLC; Notice of Filing of Proposed Rule Change To Amend Options Listing Requirements</title>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-15</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/15/2026-25422/self-regulatory-organizations-nasdaq-ise-llc-notice-of-filing-of-proposed-rule-change-to-amend"/>
+    <published>2026-12-15T00:00:00+00:00</published>
   </entry>
 </feed>
