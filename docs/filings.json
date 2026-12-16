@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T18:09:01.322709+00:00",
-  "count": 16,
+  "updated": "2026-12-16T10:38:07.082495+00:00",
+  "count": 14,
   "filings": [
     {
       "id": "dffab3095fee",
@@ -111,22 +111,6 @@
       "title": "Self-Regulatory Organizations; CME Securities Clearing Inc.; Order Approving Proposed Rule Change To Amend the CMESC Risk Management Framework Related to CMESC's Default Management Practices",
       "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24464/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-proposed-rule-change-to",
       "date": "2026-12-03",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "b52e3bf47dc5",
-      "title": "Self-Regulatory Organizations; CME Securities Clearing Inc.; Order Approving of Proposed Rule Change To Adopt Standards for Establishing Cross-Margin Arrangements and Adopt a Cross-Margin Arrangement with Chicago Mercantile Exchange Inc.",
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24374/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-of-proposed-rule-change-to",
-      "date": "2026-12-02",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "01beb9d57d35",
-      "title": "Self-Regulatory Organizations; Cboe Futures Exchange, LLC; Notice of a Filing of a Proposed Rule Change Regarding Application of CFE Rules To Reference Interests",
-      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24371/self-regulatory-organizations-cboe-futures-exchange-llc-notice-of-a-filing-of-a-proposed-rule-change",
-      "date": "2026-12-01",
       "description": "",
       "source": "national-securities-exchanges"
     }
