@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-17T03:57:46.687318+00:00",
-  "count": 14,
+  "updated": "2026-12-17T12:06:00.214022+00:00",
+  "count": 18,
   "filings": [
+    {
+      "id": "a886ac1620d2",
+      "title": "Self-Regulatory Organizations; Nasdaq ISE, LLC; Notice of Designation of a Longer Period for Commission Action on a Proposed Rule Change To Amend the Strike Price Intervals for Options on Certain Exchange-Traded Fund Shares That Meet the Qualifying Securities Criteria",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25654/self-regulatory-organizations-nasdaq-ise-llc-notice-of-designation-of-a-longer-period-for-commission",
+      "date": "2026-12-17",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
+    {
+      "id": "f444f089b168",
+      "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Rule 16.412(a)(1) To Permit the Issuance of Securities in Connection With a Qualifying Strategic Acquisition Without Shareholder Approval",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25653/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to",
+      "date": "2026-12-17",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
+    {
+      "id": "6879bfb0055e",
+      "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend the Continued Listing Standards Set Forth in Rules 16.320(b)(1) and 16.501(d)(3)(A)",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25652/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to",
+      "date": "2026-12-17",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
+    {
+      "id": "7d92597bac28",
+      "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend the Requirements Applicable to the Qualification of an \u201cIndependent Director\u201d as Described in TXSE Rule 16.405(a)(2)",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25651/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to",
+      "date": "2026-12-17",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
+    {
+      "id": "7d89a46d56de",
+      "title": "Self-Regulatory Organizations; Fixed Income Clearing Corporation; Notice of Filing of Advance Notice To Adopt Committed Repurchase Agreement Facilities",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25650/self-regulatory-organizations-fixed-income-clearing-corporation-notice-of-filing-of-advance-notice",
+      "date": "2026-12-17",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
+    {
+      "id": "104343ccac6f",
+      "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend TXSE Rules 16.002, 16.310, 16.312, 16.313, and 16.323",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25646/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to",
+      "date": "2026-12-17",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "dffab3095fee",
       "title": "Self-Regulatory Organizations; Nasdaq ISE, LLC; Notice of Filing of Proposed Rule Change To Amend Options Listing Requirements",
@@ -95,22 +143,6 @@
       "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
       "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
       "date": "2026-12-07",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "bf5b303f2c4c",
-      "title": "Self-Regulatory Organizations; The Options Clearing Corporation; Order Approving Proposed Rule Change by The Options Clearing Corporation Concerning Revisions to OCC Rule 213-Cybersecurity Obligations",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24584/self-regulatory-organizations-the-options-clearing-corporation-order-approving-proposed-rule-change",
-      "date": "2026-12-04",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "c7d209ebefc3",
-      "title": "Self-Regulatory Organizations; CME Securities Clearing Inc.; Order Approving Proposed Rule Change To Amend the CMESC Risk Management Framework Related to CMESC's Default Management Practices",
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24464/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-proposed-rule-change-to",
-      "date": "2026-12-03",
       "description": "",
       "source": "national-securities-exchanges"
     }
