@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-19T03:11:39.354416+00:00",
+  "updated": "2026-12-19T11:14:56.270970+00:00",
   "count": 17,
   "filings": [
+    {
+      "id": "2c7b4d265c0f",
+      "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Rule 16.413 (Voting Rights), Delete Supplementary Material .01 to Rule 16.413, and Make Conforming Changes to Supplementary Material .04 to Rule 16.412 (Shareholder Approval)",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25875/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to",
+      "date": "2026-12-21",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "a886ac1620d2",
       "title": "Self-Regulatory Organizations; Nasdaq ISE, LLC; Notice of Designation of a Longer Period for Commission Action on a Proposed Rule Change To Amend the Strike Price Intervals for Options on Certain Exchange-Traded Fund Shares That Meet the Qualifying Securities Criteria",
@@ -127,14 +135,6 @@
       "title": "Self-Regulatory Organizations; Long-Term Stock Exchange, Inc.; Corrected Notice of Filing of Proposed Rule Change To Amend Article III, Section 3.6 of the LTSE Bylaws Regarding Vacancies on the Board of Directors",
       "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24902/self-regulatory-organizations-long-term-stock-exchange-inc-corrected-notice-of-filing-of-proposed",
       "date": "2026-12-09",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "21a59278e61e",
-      "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Designation of Longer Period for Commission Action on Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Exchange Rule 13.003 Related to Proxy Voting",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24708/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-designation-of-longer-period-for",
-      "date": "2026-12-07",
       "description": "",
       "source": "national-securities-exchanges"
     }
