@@ -2,20 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/edwinhu/sec-sro-rss</id>
   <title>SEC Self-Regulatory Organization Rulemaking</title>
-  <updated>2026-12-22T04:55:57.182855+00:00</updated>
+  <updated>2026-12-22T13:13:18.455942+00:00</updated>
   <link href="https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking" rel="alternate"/>
   <link href="https://edwinhu.github.io/sec-sro-rss/feed.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Filtered SEC SRO filings (excludes immediate effectiveness notices and crypto)</subtitle>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/09/2026-24902/self-regulatory-organizations-long-term-stock-exchange-inc-corrected-notice-of-filing-of-proposed</id>
-    <title>Self-Regulatory Organizations; Long-Term Stock Exchange, Inc.; Corrected Notice of Filing of Proposed Rule Change To Amend Article III, Section 3.6 of the LTSE Bylaws Regarding Vacancies on the Board of Directors</title>
-    <updated>2026-12-09T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-09</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/09/2026-24902/self-regulatory-organizations-long-term-stock-exchange-inc-corrected-notice-of-filing-of-proposed"/>
-    <published>2026-12-09T00:00:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.federalregister.gov/documents/2026/12/09/2026-24909/self-regulatory-organizations-new-york-stock-exchange-llc-order-granting-approval-of-a-proposed-rule</id>
     <title>Self-Regulatory Organizations; New York Stock Exchange LLC; Order Granting Approval of a Proposed Rule Change To Amend Rule 7.10 (Clearly Erroneous Executions)</title>
@@ -159,5 +150,23 @@ Date: 2026-12-17</content>
 Date: 2026-12-21</content>
     <link href="https://www.federalregister.gov/documents/2026/12/21/2026-25875/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to"/>
     <published>2026-12-21T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/22/2026-25993/self-regulatory-organizations-nyse-american-llc-notice-of-designation-of-longer-period-for</id>
+    <title>Self-Regulatory Organizations; NYSE American LLC; Notice of Designation of Longer Period for Commission Action on Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Rules 903G and 906G</title>
+    <updated>2026-12-22T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-22</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/22/2026-25993/self-regulatory-organizations-nyse-american-llc-notice-of-designation-of-longer-period-for"/>
+    <published>2026-12-22T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/22/2026-25995/self-regulatory-organizations-nyse-arca-inc-notice-of-designation-of-longer-period-for-commission</id>
+    <title>Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Designation of Longer Period for Commission Action on Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Rules 5.32-O and 5.35-O</title>
+    <updated>2026-12-22T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-22</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/22/2026-25995/self-regulatory-organizations-nyse-arca-inc-notice-of-designation-of-longer-period-for-commission"/>
+    <published>2026-12-22T00:00:00+00:00</published>
   </entry>
 </feed>

@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-22T04:55:57.198368+00:00",
-  "count": 17,
+  "updated": "2026-12-22T13:13:18.464845+00:00",
+  "count": 18,
   "filings": [
+    {
+      "id": "40582115e739",
+      "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Designation of Longer Period for Commission Action on Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Rules 5.32-O and 5.35-O",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25995/self-regulatory-organizations-nyse-arca-inc-notice-of-designation-of-longer-period-for-commission",
+      "date": "2026-12-22",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
+    {
+      "id": "cb460c3ef698",
+      "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Designation of Longer Period for Commission Action on Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Rules 903G and 906G",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25993/self-regulatory-organizations-nyse-american-llc-notice-of-designation-of-longer-period-for",
+      "date": "2026-12-22",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "2c7b4d265c0f",
       "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Rule 16.413 (Voting Rights), Delete Supplementary Material .01 to Rule 16.413, and Make Conforming Changes to Supplementary Material .04 to Rule 16.412 (Shareholder Approval)",
@@ -126,14 +142,6 @@
       "id": "20835f3eb164",
       "title": "Self-Regulatory Organizations; New York Stock Exchange LLC; Order Granting Approval of a Proposed Rule Change To Amend Rule 7.10 (Clearly Erroneous Executions)",
       "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24909/self-regulatory-organizations-new-york-stock-exchange-llc-order-granting-approval-of-a-proposed-rule",
-      "date": "2026-12-09",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "3d9a7ed051ba",
-      "title": "Self-Regulatory Organizations; Long-Term Stock Exchange, Inc.; Corrected Notice of Filing of Proposed Rule Change To Amend Article III, Section 3.6 of the LTSE Bylaws Regarding Vacancies on the Board of Directors",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24902/self-regulatory-organizations-long-term-stock-exchange-inc-corrected-notice-of-filing-of-proposed",
       "date": "2026-12-09",
       "description": "",
       "source": "national-securities-exchanges"
