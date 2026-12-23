@@ -2,29 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/edwinhu/sec-sro-rss</id>
   <title>SEC Self-Regulatory Organization Rulemaking</title>
-  <updated>2026-12-23T12:53:48.693671+00:00</updated>
+  <updated>2026-12-23T22:25:45.853510+00:00</updated>
   <link href="https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking" rel="alternate"/>
   <link href="https://edwinhu.github.io/sec-sro-rss/feed.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Filtered SEC SRO filings (excludes immediate effectiveness notices and crypto)</subtitle>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/09/2026-24909/self-regulatory-organizations-new-york-stock-exchange-llc-order-granting-approval-of-a-proposed-rule</id>
-    <title>Self-Regulatory Organizations; New York Stock Exchange LLC; Order Granting Approval of a Proposed Rule Change To Amend Rule 7.10 (Clearly Erroneous Executions)</title>
-    <updated>2026-12-09T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-09</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/09/2026-24909/self-regulatory-organizations-new-york-stock-exchange-llc-order-granting-approval-of-a-proposed-rule"/>
-    <published>2026-12-09T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/09/2026-24910/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-order-granting</id>
-    <title>Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing and Order Granting Accelerated Approval of a Proposed Rule Change To Adopt Rules Related to the Listing and Trading of Closed-End Funds on the Exchange</title>
-    <updated>2026-12-09T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-09</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/09/2026-24910/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-order-granting"/>
-    <published>2026-12-09T00:00:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.federalregister.gov/documents/2026/12/10/2026-25019/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of</id>
     <title>Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing of Partial Amendment No. 1 and Order Instituting Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change, as Modified by Partial Amendment No. 1, To Amend FINRA Rules 0150 (Application of Rules To Exempted Securities Except Municipal Securities), 2165 (Financial Exploitation of Specified Adults) and 4512 (Customer Account Information) and To Adopt FINRA Rule 2166 (Temporary Delays for Suspected Fraud)</title>
@@ -168,5 +150,14 @@ Date: 2026-12-22</content>
 Date: 2026-12-22</content>
     <link href="https://www.federalregister.gov/documents/2026/12/22/2026-25995/self-regulatory-organizations-nyse-arca-inc-notice-of-designation-of-longer-period-for-commission"/>
     <published>2026-12-22T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/23/2026-26129/self-regulatory-organizations-nyse-american-llc-notice-of-designation-of-a-longer-period-for</id>
+    <title>Self-Regulatory Organizations; NYSE American LLC; Notice of Designation of a Longer Period for Commission Action on a Proposed Rule Change Amending Section 341 of the NYSE American Company Guide To Address Multi-Step Transactions</title>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-23</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/23/2026-26129/self-regulatory-organizations-nyse-american-llc-notice-of-designation-of-a-longer-period-for"/>
+    <published>2026-12-23T00:00:00+00:00</published>
   </entry>
 </feed>

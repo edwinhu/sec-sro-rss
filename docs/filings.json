@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-23T12:53:48.700215+00:00",
-  "count": 18,
+  "updated": "2026-12-23T22:25:45.920350+00:00",
+  "count": 17,
   "filings": [
+    {
+      "id": "821f99ed7675",
+      "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Designation of a Longer Period for Commission Action on a Proposed Rule Change Amending Section 341 of the NYSE American Company Guide To Address Multi-Step Transactions",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26129/self-regulatory-organizations-nyse-american-llc-notice-of-designation-of-a-longer-period-for",
+      "date": "2026-12-23",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "40582115e739",
       "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Designation of Longer Period for Commission Action on Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Rules 5.32-O and 5.35-O",
@@ -129,22 +137,6 @@
       "date": "2026-12-10",
       "description": "",
       "source": "finra"
-    },
-    {
-      "id": "36a09502068d",
-      "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing and Order Granting Accelerated Approval of a Proposed Rule Change To Adopt Rules Related to the Listing and Trading of Closed-End Funds on the Exchange",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24910/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-order-granting",
-      "date": "2026-12-09",
-      "description": "",
-      "source": "national-securities-exchanges"
-    },
-    {
-      "id": "20835f3eb164",
-      "title": "Self-Regulatory Organizations; New York Stock Exchange LLC; Order Granting Approval of a Proposed Rule Change To Amend Rule 7.10 (Clearly Erroneous Executions)",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24909/self-regulatory-organizations-new-york-stock-exchange-llc-order-granting-approval-of-a-proposed-rule",
-      "date": "2026-12-09",
-      "description": "",
-      "source": "national-securities-exchanges"
     }
   ]
 }
