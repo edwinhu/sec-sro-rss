@@ -2,92 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/edwinhu/sec-sro-rss</id>
   <title>SEC Self-Regulatory Organization Rulemaking</title>
-  <updated>2026-12-29T22:57:20.086445+00:00</updated>
+  <updated>2026-12-30T04:14:58.002608+00:00</updated>
   <link href="https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking" rel="alternate"/>
   <link href="https://edwinhu.github.io/sec-sro-rss/feed.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Filtered SEC SRO filings (excludes immediate effectiveness notices and crypto)</subtitle>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/17/2026-25646/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to</id>
-    <title>Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend TXSE Rules 16.002, 16.310, 16.312, 16.313, and 16.323</title>
-    <updated>2026-12-17T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-17</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/17/2026-25646/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to"/>
-    <published>2026-12-17T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/17/2026-25650/self-regulatory-organizations-fixed-income-clearing-corporation-notice-of-filing-of-advance-notice</id>
-    <title>Self-Regulatory Organizations; Fixed Income Clearing Corporation; Notice of Filing of Advance Notice To Adopt Committed Repurchase Agreement Facilities</title>
-    <updated>2026-12-17T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-17</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/17/2026-25650/self-regulatory-organizations-fixed-income-clearing-corporation-notice-of-filing-of-advance-notice"/>
-    <published>2026-12-17T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/17/2026-25651/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to</id>
-    <title>Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend the Requirements Applicable to the Qualification of an “Independent Director” as Described in TXSE Rule 16.405(a)(2)</title>
-    <updated>2026-12-17T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-17</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/17/2026-25651/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to"/>
-    <published>2026-12-17T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/17/2026-25652/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to</id>
-    <title>Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend the Continued Listing Standards Set Forth in Rules 16.320(b)(1) and 16.501(d)(3)(A)</title>
-    <updated>2026-12-17T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-17</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/17/2026-25652/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to"/>
-    <published>2026-12-17T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/17/2026-25653/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to</id>
-    <title>Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Rule 16.412(a)(1) To Permit the Issuance of Securities in Connection With a Qualifying Strategic Acquisition Without Shareholder Approval</title>
-    <updated>2026-12-17T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-17</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/17/2026-25653/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to"/>
-    <published>2026-12-17T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/17/2026-25654/self-regulatory-organizations-nasdaq-ise-llc-notice-of-designation-of-a-longer-period-for-commission</id>
-    <title>Self-Regulatory Organizations; Nasdaq ISE, LLC; Notice of Designation of a Longer Period for Commission Action on a Proposed Rule Change To Amend the Strike Price Intervals for Options on Certain Exchange-Traded Fund Shares That Meet the Qualifying Securities Criteria</title>
-    <updated>2026-12-17T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-17</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/17/2026-25654/self-regulatory-organizations-nasdaq-ise-llc-notice-of-designation-of-a-longer-period-for-commission"/>
-    <published>2026-12-17T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/21/2026-25875/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to</id>
-    <title>Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Rule 16.413 (Voting Rights), Delete Supplementary Material .01 to Rule 16.413, and Make Conforming Changes to Supplementary Material .04 to Rule 16.412 (Shareholder Approval)</title>
-    <updated>2026-12-21T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-21</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/21/2026-25875/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to"/>
-    <published>2026-12-21T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/22/2026-25993/self-regulatory-organizations-nyse-american-llc-notice-of-designation-of-longer-period-for</id>
-    <title>Self-Regulatory Organizations; NYSE American LLC; Notice of Designation of Longer Period for Commission Action on Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Rules 903G and 906G</title>
-    <updated>2026-12-22T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-22</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/22/2026-25993/self-regulatory-organizations-nyse-american-llc-notice-of-designation-of-longer-period-for"/>
-    <published>2026-12-22T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.federalregister.gov/documents/2026/12/22/2026-25995/self-regulatory-organizations-nyse-arca-inc-notice-of-designation-of-longer-period-for-commission</id>
-    <title>Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Designation of Longer Period for Commission Action on Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Rules 5.32-O and 5.35-O</title>
-    <updated>2026-12-22T00:00:00+00:00</updated>
-    <content>Source: National Securities Exchanges
-Date: 2026-12-22</content>
-    <link href="https://www.federalregister.gov/documents/2026/12/22/2026-25995/self-regulatory-organizations-nyse-arca-inc-notice-of-designation-of-longer-period-for-commission"/>
-    <published>2026-12-22T00:00:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.federalregister.gov/documents/2026/12/23/2026-26129/self-regulatory-organizations-nyse-american-llc-notice-of-designation-of-a-longer-period-for</id>
     <title>Self-Regulatory Organizations; NYSE American LLC; Notice of Designation of a Longer Period for Commission Action on a Proposed Rule Change Amending Section 341 of the NYSE American Company Guide To Address Multi-Step Transactions</title>
@@ -141,5 +60,41 @@ Date: 2026-12-28</content>
 Date: 2026-12-28</content>
     <link href="https://www.federalregister.gov/documents/2026/12/28/2026-26261/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to"/>
     <published>2026-12-28T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/29/2026-26414/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-of-a-proposed-rule-change-to-adopt</id>
+    <title>Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing of a Proposed Rule Change To Adopt Rule 8.23</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-29</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/29/2026-26414/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-of-a-proposed-rule-change-to-adopt"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/29/2026-26415/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to</id>
+    <title>Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Its Rules To Adopt Listing Standards Specific to Interval Funds</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-29</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/29/2026-26415/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/29/2026-26441/self-regulatory-organizations-the-depository-trust-company-order-instituting-proceedings-to</id>
+    <title>Self-Regulatory Organizations; The Depository Trust Company; Order Instituting Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Establish and Implement AnnounceDirect for the Submission of Corporate Action Announcements</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-29</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/29/2026-26441/self-regulatory-organizations-the-depository-trust-company-order-instituting-proceedings-to"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2026/12/29/2026-26443/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to</id>
+    <title>Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Rule 11.009 To Introduce a Shared Price Improvement Mechanism</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2026-12-29</content>
+    <link href="https://www.federalregister.gov/documents/2026/12/29/2026-26443/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to"/>
+    <published>2026-12-29T00:00:00+00:00</published>
   </entry>
 </feed>
