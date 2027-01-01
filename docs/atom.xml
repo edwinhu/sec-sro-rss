@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/edwinhu/sec-sro-rss</id>
   <title>SEC Self-Regulatory Organization Rulemaking</title>
-  <updated>2027-01-01T04:43:06.634098+00:00</updated>
+  <updated>2027-01-01T14:12:45.683322+00:00</updated>
   <link href="https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking" rel="alternate"/>
   <link href="https://edwinhu.github.io/sec-sro-rss/feed.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -96,5 +96,14 @@ Date: 2026-12-29</content>
 Date: 2026-12-29</content>
     <link href="https://www.federalregister.gov/documents/2026/12/29/2026-26443/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to"/>
     <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalregister.gov/documents/2027/01/04/2026-26662/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-of-a-proposed-rule-change-to-amend</id>
+    <title>Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing of a Proposed Rule Change To Amend Rule 5.1(c) To Establish an Eligibility Criterion Permitting Newly Listed Options on Underlying Securities That Began Trading Through an Initial Public Offering To Trade During Extended Trading Hours Sessions</title>
+    <updated>2027-01-04T00:00:00+00:00</updated>
+    <content>Source: National Securities Exchanges
+Date: 2027-01-04</content>
+    <link href="https://www.federalregister.gov/documents/2027/01/04/2026-26662/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-of-a-proposed-rule-change-to-amend"/>
+    <published>2027-01-04T00:00:00+00:00</published>
   </entry>
 </feed>

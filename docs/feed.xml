@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:43:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:12:45 +0000</lastBuildDate>
     <item>
       <title>Self-Regulatory Organizations; NYSE American LLC; Notice of Designation of a Longer Period for Commission Action on a Proposed Rule Change Amending Section 341 of the NYSE American Company Guide To Address Multi-Step Transactions</title>
       <link>https://www.federalregister.gov/documents/2026/12/23/2026-26129/self-regulatory-organizations-nyse-american-llc-notice-of-designation-of-a-longer-period-for</link>
@@ -88,6 +88,14 @@ Date: 2026-12-29</description>
 Date: 2026-12-29</description>
       <guid isPermaLink="false">https://www.federalregister.gov/documents/2026/12/29/2026-26443/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing of a Proposed Rule Change To Amend Rule 5.1(c) To Establish an Eligibility Criterion Permitting Newly Listed Options on Underlying Securities That Began Trading Through an Initial Public Offering To Trade During Extended Trading Hours Sessions</title>
+      <link>https://www.federalregister.gov/documents/2027/01/04/2026-26662/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-of-a-proposed-rule-change-to-amend</link>
+      <description>Source: National Securities Exchanges
+Date: 2027-01-04</description>
+      <guid isPermaLink="false">https://www.federalregister.gov/documents/2027/01/04/2026-26662/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-of-a-proposed-rule-change-to-amend</guid>
+      <pubDate>Mon, 04 Jan 2027 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

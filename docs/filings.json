@@ -1,7 +1,15 @@
 {
-  "updated": "2027-01-01T04:43:06.652289+00:00",
-  "count": 10,
+  "updated": "2027-01-01T14:12:45.694579+00:00",
+  "count": 11,
   "filings": [
+    {
+      "id": "b9d3b8d806fe",
+      "title": "Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing of a Proposed Rule Change To Amend Rule 5.1(c) To Establish an Eligibility Criterion Permitting Newly Listed Options on Underlying Securities That Began Trading Through an Initial Public Offering To Trade During Extended Trading Hours Sessions",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26662/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-of-a-proposed-rule-change-to-amend",
+      "date": "2027-01-04",
+      "description": "",
+      "source": "national-securities-exchanges"
+    },
     {
       "id": "5ce71c7cabf1",
       "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Rule 11.009 To Introduce a Shared Price Improvement Mechanism",
